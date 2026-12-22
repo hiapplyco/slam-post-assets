@@ -6,7 +6,7 @@ Center story of Dec. 17, 2026: https://www.sandiego.edu/newscenter/175086
 | file | what it is |
 |---|---|
 | `usd-robots.mp4` | 19 s seamless loop, 1080x1350 (4:5), 30 fps, H.264, silent |
-| `usd-robots-still.png` | the frame at t = 11.5 s, the still the post was queued with |
+| `usd-robots-still.png` | the frame at t = 11.5 s; the post was first queued with it, then published with the video |
 | `scene.js` | the landscape, the machines and their choreography, as SVG posed by `frame(t)` |
 | `render.js`, `copy.json` | the Playwright + ffmpeg renderer, and the header and footer text |
 
@@ -21,7 +21,8 @@ One landscape instead of a numbered list. Each caption sits beside the machine i
 - 13-19 s: the hiker gets the espresso, the sun comes back up and everything returns to its start.
 
 The three are separate student projects. The espresso delivery that links them is the cartoon's joke, not a claim in the
-story, and the machines are illustrations, not the students' builds: the post's alt text says so. No generative
+story, and the machines are illustrations, not the students' builds. The still's alt text said so; the published video
+carries no alt text. No generative
 image or video model was used, and there is no logo, wordmark or URL in the frame.
 
 ## Re-render
